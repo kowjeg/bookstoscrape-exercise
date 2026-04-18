@@ -1,9 +1,9 @@
 START_URL = 'https://books.toscrape.com/'
 TIMEOUT = 10
-MAX_PAGES = 50
+MAX_PAGES = 5
 
-CSV_FILE = '.data/books_data.csv'
-EXCEL_FILE = '.data/books_data.xlsx'
+CSV_FILE = 'data/books_data.csv'
+EXCEL_FILE = 'data/books_data.xlsx'
 
 HEADLESS = False
 
